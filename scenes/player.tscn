@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bmx7ckl3i4ilg"]
+
+[ext_resource type="Script" uid="uid://c3d3ch0p0pe28" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1392718199]
+y_sort_enabled = true
+collision_layer = 2
+script = ExtResource("1_3vyb7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=908407459]
+y_sort_enabled = true
+offset_left = -8.0
+offset_top = -40.0
+offset_right = 8.0
+color = Color(0.92, 0.4692, 0.47671324, 1)
