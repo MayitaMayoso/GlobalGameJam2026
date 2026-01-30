@@ -12,14 +12,14 @@ func _ready() -> void:
 	var limit_top = cam_pos.y - (screen_size.y / 2)
 	var limit_bottom = cam_pos.y + (screen_size.y / 2)
 
-	for i in range(200):
+	for i in range(20):
 		var instance = CHARACTER.instantiate()
 		
 		instance.position.x = randf_range(limit_left, limit_right)
 		instance.position.y = randf_range(limit_top, limit_bottom)
 		
-		add_child(instance)
+		get_parent().add_child.call_deferred(instance)
 		
-func _process(delta: float) -> void:
-	if Input.is_key_pressed(KEY_R):
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("game_restart"):
 		get_tree().reload_current_scene()

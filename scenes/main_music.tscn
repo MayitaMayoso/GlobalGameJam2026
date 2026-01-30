@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://buw3kubadw5vv"]
+
+[ext_resource type="AudioStream" uid="uid://d2xqjp55hplk6" path="res://assets/audio/victorian-violin-waltz-222298.mp3" id="1_k6dxv"]
+
+[node name="MainMusic" type="AudioStreamPlayer" unique_id=363364432]
+stream = ExtResource("1_k6dxv")
+autoplay = true
+parameters/looping = true

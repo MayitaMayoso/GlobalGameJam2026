@@ -13,7 +13,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, (direction * SPEED).x, ACCELERATION)
 		velocity.y = move_toward(velocity.y, (direction * SPEED).y, ACCELERATION)
 	else:
-		velocity.x = move_toward(velocity.x, 0, ACCELERATION * .8)
-		velocity.y = move_toward(velocity.y, 0, ACCELERATION * .8)
+		velocity.x = move_toward(velocity.x, 0., ACCELERATION * .8)
+		velocity.y = move_toward(velocity.y, 0., ACCELERATION * .8)
 
 	move_and_slide()

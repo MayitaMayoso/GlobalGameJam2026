@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://1jq8mi7oj4e2"]
 
 [ext_resource type="Script" uid="uid://cqdfpfs3xmi4q" path="res://scripts/game_manager.gd" id="1_w5aja"]
-[ext_resource type="PackedScene" uid="uid://bmx7ckl3i4ilg" path="res://scenes/player.tscn" id="2_onqr8"]
+[ext_resource type="Texture2D" uid="uid://m3jxstmde4g4" path="res://assets/images/dance_hall.png" id="1_ycayy"]
 
 [node name="GameScene" type="Node2D" unique_id=338181538]
 y_sort_enabled = true
@@ -11,15 +11,8 @@ unique_name_in_owner = true
 y_sort_enabled = true
 script = ExtResource("1_w5aja")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=406164280]
-offset_left = -512.0
-offset_top = -256.0
-offset_right = 512.0
-offset_bottom = 256.0
-color = Color(0.8935969, 0.82512516, 0.7608613, 1)
+[node name="DanceHall" type="Sprite2D" parent="." unique_id=1660264398]
+z_index = -1000
+texture = ExtResource("1_ycayy")
 
-[node name="Player" parent="." unique_id=1392718199 instance=ExtResource("2_onqr8")]
-ACCELERATION = 80.0
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1222068044]
-zoom = Vector2(4, 4)
+[node name="Camera2D" type="Camera2D" parent="." unique_id=195450571]
